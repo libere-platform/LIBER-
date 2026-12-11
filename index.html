@@ -6,7 +6,6 @@
   <title>LIBERÉ — A freed Life is a freed Soul.</title>
   <style>
     :root {
-      /* Comforting & Relaxing Autumn Palette */
       --bg-cream: #faf5ee;
       --bg-linen: #fffdf9;
       --bg-sand: #f2e6d8;
@@ -50,7 +49,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Header & Enlarged Unique Branding */
     header {
       position: sticky;
       top: 0;
@@ -160,7 +158,6 @@
       background-color: var(--accent-terracotta);
     }
 
-    /* Longer Expandable Global Search Bar */
     .global-search-bar {
       max-width: 1120px;
       margin: 0 auto;
@@ -206,7 +203,6 @@
       color: var(--accent-terracotta);
     }
 
-    /* Buttons */
     .btn-primary {
       background-color: var(--accent-terracotta);
       color: #ffffff;
@@ -242,7 +238,6 @@
       background-color: var(--bg-sage-soft);
     }
 
-    /* Hero Section */
     .hero {
       max-width: 1120px;
       margin: 0 auto;
@@ -295,7 +290,6 @@
       flex-wrap: wrap;
     }
 
-    /* Section Containers */
     .section {
       max-width: 1120px;
       margin: 0 auto;
@@ -319,7 +313,6 @@
       font-size: 0.96rem;
     }
 
-    /* Three Core Pillars */
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -382,7 +375,6 @@
       font-size: 0.94rem;
     }
 
-    /* Moving Slides: Quick Information About Us */
     .about-carousel-box {
       background: linear-gradient(135deg, var(--bg-sand) 0%, var(--bg-sage-soft) 100%);
       border: 1px solid var(--border-almond);
@@ -490,7 +482,6 @@
       background-color: var(--accent-terracotta);
     }
 
-    /* "TO: [Name] / MESSAGES" Wall & Dedicated Search Bar */
     .messages-controls {
       display: flex;
       justify-content: space-between;
@@ -539,7 +530,6 @@
       border-radius: 999px;
     }
 
-    /* Clickable TO: Message Cards */
     .to-card {
       background-color: var(--bg-linen);
       border: 1px solid var(--border-almond);
@@ -610,7 +600,6 @@
       gap: 0.3rem;
     }
 
-    /* Community Reflections & Freedom Gallery Feed */
     .filter-pills {
       display: flex;
       justify-content: center;
@@ -643,7 +632,6 @@
       gap: 1.35rem;
     }
 
-    /* Clickable Reflections & Moments Cards */
     .feed-card {
       background-color: var(--bg-linen);
       border: 1px solid var(--border-almond);
@@ -715,7 +703,6 @@
       border-top: 1px solid rgba(229, 214, 197, 0.55);
     }
 
-    /* Feedback Section */
     .feedback-box {
       background-color: var(--bg-linen);
       border: 1px solid var(--border-almond);
@@ -797,7 +784,6 @@
       font-size: 0.9rem;
     }
 
-    /* Modals (Create Modal & Reader/Comment Modal) */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -878,7 +864,6 @@
       resize: vertical;
     }
 
-    /* Reader & Comment Popup Specific Styles */
     .detail-badge-row {
       display: flex;
       align-items: center;
@@ -987,6 +972,28 @@
       border-radius: var(--radius-md);
     }
 
+    .db-status {
+      display: none;
+      position: fixed;
+      left: 50%;
+      bottom: 1.25rem;
+      transform: translateX(-50%);
+      z-index: 80;
+      max-width: 560px;
+      width: calc(100% - 2rem);
+      padding: 0.85rem 1.1rem;
+      border-radius: var(--radius-md);
+      background-color: #fbe9e3;
+      border: 1px solid var(--accent-terracotta);
+      color: var(--text-espresso);
+      font-size: 0.88rem;
+      box-shadow: var(--shadow-warm);
+    }
+
+    .db-status.show {
+      display: block;
+    }
+
     footer {
       border-top: 1px solid var(--border-almond);
       background-color: var(--bg-sand);
@@ -1006,7 +1013,6 @@
 </head>
 <body>
 
-  <!-- Navigation Bar with Enlarged LIBERÉ & Flying-Bird Logo -->
   <header>
     <div class="nav-wrapper">
       <a href="#home" class="brand">
@@ -1043,21 +1049,19 @@
       </div>
     </div>
 
-    <!-- Longer Expandable Search Bar -->
     <div class="global-search-bar" id="globalSearchBar">
       <div class="search-input-box">
         <span>&#128269;</span>
         <input
           type="text"
           id="globalSearchInput"
-          placeholder="Search messages by name, journal reflections, or comforting thoughts..."
+          placeholder="Search all messages, recipient names, journal reflections, or comforting thoughts..."
         />
         <button class="clear-search-btn" id="clearGlobalSearch" title="Clear search">&times;</button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
   <section class="hero" id="home">
     <span class="tagline-pill">A freed Life is a freed Soul.</span>
     <h1>A freed Life, a freed Soul.</h1>
@@ -1071,7 +1075,6 @@
     </div>
   </section>
 
-  <!-- Three Core Pillars -->
   <section class="section" id="pillars">
     <div class="pillars-grid">
       <div class="pillar-card" data-jump="Freedom Journal">
@@ -1094,7 +1097,6 @@
     </div>
   </section>
 
-  <!-- Moving Slides: Quick Information About Us -->
   <section class="section" id="about">
     <div class="about-carousel-box" id="carouselBox">
       <div class="slides-track">
@@ -1135,7 +1137,6 @@
     </div>
   </section>
 
-  <!-- Scrollable "TO: [Name] / MESSAGES" Wall + Search Bar 2 -->
   <section class="section" id="souls">
     <div class="section-header">
       <h2>The Freed Souls &mdash; Open Messages</h2>
@@ -1148,7 +1149,7 @@
         <input
           type="text"
           id="recipientSearchInput"
-          placeholder="Search by recipient name (e.g., To: Maya, Future Me, Anyone Tired)..."
+          placeholder="Search by recipient name or message words (e.g., Maya, Future Me, behind)..."
         />
       </div>
       <button class="btn-primary" id="openToModalBtn">+ Write a &ldquo;To:&rdquo; Message</button>
@@ -1157,7 +1158,6 @@
     <div class="messages-scroll-area" id="toMessagesGrid"></div>
   </section>
 
-  <!-- Freedom Journal & Freedom Gallery Feed -->
   <section class="section" id="community-feed">
     <div class="section-header">
       <h2>Reflections &amp; Moments</h2>
@@ -1174,7 +1174,6 @@
     <div class="feed-grid" id="feedGrid"></div>
   </section>
 
-  <!-- Feedback Section -->
   <section class="section" id="feedback">
     <div class="feedback-box">
       <h2>We would love to know what you think about us</h2>
@@ -1204,7 +1203,9 @@
     <p style="margin-top: 0.35rem; font-size: 0.82rem;">A safe space to understand yourself, express your emotions, and breathe.</p>
   </footer>
 
-  <!-- Modal 1: Posting New "To:" Messages or Journal/Gallery Entries -->
+  <div class="db-status" id="dbStatus" role="alert"></div>
+
+  <!-- Modal 1: Create Post -->
   <div class="modal-backdrop" id="shareModal">
     <div class="modal-card">
       <div class="modal-top">
@@ -1243,7 +1244,7 @@
     </div>
   </div>
 
-  <!-- Modal 2: Click-to-Open Reader & Leave Words (Comments) -->
+  <!-- Modal 2: Reader & Comments -->
   <div class="modal-backdrop" id="detailModal">
     <div class="modal-card">
       <div class="modal-top">
@@ -1278,50 +1279,72 @@
     </div>
   </div>
 
-  <script>
-    // Initial Data with Unique IDs
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import {
+      getFirestore,
+      collection,
+      addDoc,
+      onSnapshot,
+      query,
+      orderBy,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDO7Kmj7MwUnPyojj13IuBXr2tWjPDEjwA",
+      authDomain: "libere-platform.firebaseapp.com",
+      projectId: "libere-platform",
+      storageBucket: "libere-platform.firebasestorage.app",
+      messagingSenderId: "927907882950",
+      appId: "1:927907882950:web:d168f88ceb1997f97934c7"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
     const initialToMessages = [
       {
         id: "to-1",
         to: "Anyone Feeling Behind",
         message: "You are not late to your own life. Take a deep breath—healing and figuring things out do not follow a deadline.",
         tag: "Comfort",
-        date: "Today"
+        date: "Featured"
       },
       {
         id: "to-2",
         to: "My Future Self",
         message: "I hope you remember how hard we tried during the quiet nights when we doubted everything. I am proud of you for keeping going.",
         tag: "Self-Love",
-        date: "2h ago"
+        date: "Featured"
       },
       {
         id: "to-3",
         to: "Sam",
         message: "You don't always have to carry everyone else's expectations on your shoulders. It is okay to rest.",
         tag: "Encouragement",
-        date: "5h ago"
+        date: "Featured"
       },
       {
         id: "to-4",
         to: "The Version of Me Who Tried to Fit In",
         message: "Thank you for trying to keep us safe, but we are allowed to be uniquely ourselves now.",
         tag: "Freedom",
-        date: "1d ago"
+        date: "Featured"
       },
       {
         id: "to-5",
         to: "Late Night Overthinkers",
         message: "Not every worry in your head is a prediction. Unclench your jaw, drop your shoulders, and let tonight be gentle.",
         tag: "Peace",
-        date: "1d ago"
+        date: "Featured"
       },
       {
         id: "to-6",
         to: "A Friend I Outgrew",
         message: "Even though our paths went different ways, I still genuinely hope you find everything that makes your soul feel light.",
         tag: "Closure",
-        date: "2d ago"
+        date: "Featured"
       }
     ];
 
@@ -1346,7 +1369,7 @@
         id: "feed-3",
         category: "The Freed Souls",
         title: "To Everyone Uncertain About College & Career",
-        meta: "Community Circle · 18 Hearts",
+        meta: "Community Circle · Shared Note",
         content: "You don't need a five-year master plan at nineteen. Focus on the next honest step that aligns with who you are.",
         gradient: ""
       },
@@ -1360,29 +1383,24 @@
       }
     ];
 
-    // Starter Gentle Comments
     const starterComments = {
       "to-1": [
-        { author: "Maya", text: "Needed to read this tonight while stressing over deadlines. Thank you.", time: "1h ago" }
+        { author: "Maya", text: "Needed to read this tonight while stressing over deadlines. Thank you.", time: "Featured" }
       ],
       "to-2": [
-        { author: "Anonymous Soul", text: "Your future self is already cheering for you.", time: "30m ago" }
+        { author: "Anonymous Soul", text: "Your future self is already cheering for you.", time: "Featured" }
       ],
       "feed-1": [
-        { author: "Liam", text: "Choosing yourself over constant approval is scary at first, but so freeing.", time: "3h ago" }
-      ],
-      "feed-3": [
-        { author: "Cla", text: "Taking it one honest step at a time. Sending warmth to everyone figuring it out!", time: "2h ago" }
+        { author: "Liam", text: "Choosing yourself over constant approval is scary at first, but so freeing.", time: "Featured" }
       ]
     };
 
-    // Load saved posts & comments from localStorage
-    const savedTo = JSON.parse(localStorage.getItem("libere_to_messages")) || [];
-    const savedFeed = JSON.parse(localStorage.getItem("libere_feed_entries")) || [];
-    const savedComments = JSON.parse(localStorage.getItem("libere_comments_v1")) || starterComments;
+    let cloudToMessages = [];
+    let cloudFeedEntries = [];
+    let allCommentsMap = { ...starterComments };
 
-    let toMessages = [...savedTo, ...initialToMessages];
-    let feedEntries = [...savedFeed, ...initialFeedEntries];
+    let toMessages = [...initialToMessages];
+    let feedEntries = [...initialFeedEntries];
 
     let globalQuery = "";
     let recipientQuery = "";
@@ -1399,19 +1417,112 @@
       }[ch]));
     }
 
-    function getCommentsFor(id) {
-      return savedComments[id] || [];
+    function formatDate(ts) {
+      if (!ts) return "Just now";
+      if (typeof ts === "string") return ts;
+      if (ts.toDate) {
+        return ts.toDate().toLocaleDateString(undefined, { month: "short", day: "numeric" });
+      }
+      return "Recent";
     }
 
-    // Render "TO:" Messages Wall
+    function getCommentsFor(id) {
+      return allCommentsMap[id] || [];
+    }
+
+    // Shows database problems on the page instead of failing silently.
+    function showDbError(action, err) {
+      console.error(`[Liberé] ${action} failed:`, err);
+      const box = document.getElementById("dbStatus");
+      let hint = "Please try again in a moment.";
+      if (err && err.code === "permission-denied") {
+        hint = "The database refused the request. Check the Firestore security rules in the Firebase console.";
+      } else if (err && (err.code === "unavailable" || err.code === "deadline-exceeded")) {
+        hint = "Couldn't reach the database. Check your internet connection or whether this page's host blocks Firebase.";
+      } else if (err && err.code === "failed-precondition") {
+        hint = "The database isn't set up correctly (it may not have been created yet in the Firebase console).";
+      }
+      box.textContent = `Couldn't ${action}. ${hint}`;
+      box.classList.add("show");
+      clearTimeout(showDbError._t);
+      showDbError._t = setTimeout(() => box.classList.remove("show"), 9000);
+    }
+
+    // Runs a write, but gives up waiting after 10s so the page never hangs.
+    function withTimeout(promise, ms = 10000) {
+      return Promise.race([
+        promise,
+        new Promise((_, reject) =>
+          setTimeout(() => reject({ code: "deadline-exceeded" }), ms)
+        )
+      ]);
+    }
+
+    onSnapshot(
+      query(collection(db, "to_messages"), orderBy("createdAt", "desc")),
+      (snapshot) => {
+        cloudToMessages = snapshot.docs.map(doc => ({
+          id: doc.id,
+          to: doc.data().to || "Someone",
+          message: doc.data().message || "",
+          tag: doc.data().tag || "Soul Note",
+          date: formatDate(doc.data().createdAt)
+        }));
+        toMessages = [...cloudToMessages, ...initialToMessages];
+        renderToMessages();
+      },
+      (err) => showDbError("load shared messages", err)
+    );
+
+    onSnapshot(
+      query(collection(db, "feed_entries"), orderBy("createdAt", "desc")),
+      (snapshot) => {
+        cloudFeedEntries = snapshot.docs.map(doc => ({
+          id: doc.id,
+          category: doc.data().category || "Freedom Journal",
+          title: doc.data().title || "Untitled Reflection",
+          meta: doc.data().meta || formatDate(doc.data().createdAt),
+          content: doc.data().content || "",
+          gradient: doc.data().gradient || ""
+        }));
+        feedEntries = [...cloudFeedEntries, ...initialFeedEntries];
+        renderFeed();
+      },
+      (err) => showDbError("load reflections", err)
+    );
+
+    onSnapshot(
+      query(collection(db, "comments"), orderBy("createdAt", "asc")),
+      (snapshot) => {
+        const rebuilt = { ...starterComments };
+        snapshot.docs.forEach(doc => {
+          const data = doc.data();
+          if (!rebuilt[data.itemId]) rebuilt[data.itemId] = [];
+          rebuilt[data.itemId].push({
+            author: data.author || "Anonymous Soul",
+            text: data.text || "",
+            time: formatDate(data.createdAt)
+          });
+        });
+        allCommentsMap = rebuilt;
+        if (activeItemId) renderModalComments(activeItemId);
+        renderToMessages();
+        renderFeed();
+      },
+      (err) => showDbError("load comments", err)
+    );
+
     function renderToMessages() {
       const container = document.getElementById("toMessagesGrid");
       const filtered = toMessages.filter(item => {
-        const matchesRecipient = item.to.toLowerCase().includes(recipientQuery.toLowerCase());
+        const qLocal = recipientQuery.toLowerCase();
+        const matchesLocal = !qLocal ||
+          item.to.toLowerCase().includes(qLocal) ||
+          item.message.toLowerCase().includes(qLocal);
         const matchesGlobal = !globalQuery ||
           item.to.toLowerCase().includes(globalQuery) ||
           item.message.toLowerCase().includes(globalQuery);
-        return matchesRecipient && matchesGlobal;
+        return matchesLocal && matchesGlobal;
       });
 
       if (filtered.length === 0) {
@@ -1440,7 +1551,6 @@
       }).join("");
     }
 
-    // Render Journal, Freed Souls & Gallery Feed
     function renderFeed() {
       const container = document.getElementById("feedGrid");
       const filtered = feedEntries.filter(item => {
@@ -1480,7 +1590,6 @@
       }).join("");
     }
 
-    // Open Detail Reader & Comment Modal
     const detailModal = document.getElementById("detailModal");
 
     function renderModalComments(itemId) {
@@ -1543,7 +1652,6 @@
       detailModal.classList.add("open");
     }
 
-    // Event Delegation for Clicking Any Message or Reflection Card
     document.getElementById("toMessagesGrid").addEventListener("click", (e) => {
       const card = e.target.closest(".to-card");
       if (card) openDetailModal("to", card.dataset.id);
@@ -1554,8 +1662,7 @@
       if (card) openDetailModal("feed", card.dataset.id);
     });
 
-    // Submit a New Comment / Leave Words
-    document.getElementById("commentForm").addEventListener("submit", (e) => {
+    document.getElementById("commentForm").addEventListener("submit", async (e) => {
       e.preventDefault();
       if (!activeItemId) return;
 
@@ -1563,22 +1670,19 @@
       const textVal = document.getElementById("commentInput").value.trim();
       if (!textVal) return;
 
-      if (!savedComments[activeItemId]) {
-        savedComments[activeItemId] = [];
+      try {
+        await withTimeout(addDoc(collection(db, "comments"), {
+          itemId: activeItemId,
+          author: authorVal,
+          text: textVal,
+          createdAt: serverTimestamp()
+        }));
+      } catch (err) {
+        showDbError("save your comment", err);
+        return;
       }
 
-      savedComments[activeItemId].push({
-        author: authorVal,
-        text: textVal,
-        time: "Just now"
-      });
-
-      localStorage.setItem("libere_comments_v1", JSON.stringify(savedComments));
-
       e.target.reset();
-      renderModalComments(activeItemId);
-      renderToMessages();
-      renderFeed();
     });
 
     document.getElementById("closeDetailModal").addEventListener("click", () => {
@@ -1589,7 +1693,6 @@
       if (e.target === detailModal) detailModal.classList.remove("open");
     });
 
-    // Moving Slides Logic
     const slides = document.querySelectorAll(".slide");
     const dots = document.querySelectorAll(".dot");
     let currentSlide = 0;
@@ -1613,7 +1716,6 @@
       slideTimer = setInterval(() => showSlide(currentSlide + 1), 5000);
     });
 
-    // Global Expandable Search Bar
     const globalSearchBar = document.getElementById("globalSearchBar");
     const globalSearchInput = document.getElementById("globalSearchInput");
 
@@ -1637,13 +1739,11 @@
       renderFeed();
     });
 
-    // Dedicated "TO:" Recipient Search Bar
     document.getElementById("recipientSearchInput").addEventListener("input", (e) => {
       recipientQuery = e.target.value.trim();
       renderToMessages();
     });
 
-    // Pillar Card Jump & Filter
     document.querySelectorAll(".pillar-card").forEach(card => {
       card.addEventListener("click", () => {
         const targetCat = card.dataset.jump;
@@ -1656,7 +1756,6 @@
       });
     });
 
-    // Feed Category Pills
     document.querySelectorAll(".pill-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".pill-btn").forEach(b => b.classList.remove("active"));
@@ -1666,12 +1765,10 @@
       });
     });
 
-    // Notification Bell Gentle Reminder
     document.getElementById("notifBtn").addEventListener("click", () => {
       alert("Daily Liberé Reminder:\n\nYou were born to live, not merely to fit in. Take a slow breath today.");
     });
 
-    // Create New Post Modal Controls
     const shareModal = document.getElementById("shareModal");
     const postTypeSelect = document.getElementById("postType");
     const recipientField = document.getElementById("recipientField");
@@ -1699,47 +1796,51 @@
       if (e.target === shareModal) shareModal.classList.remove("open");
     });
 
-    document.getElementById("postForm").addEventListener("submit", (e) => {
+    document.getElementById("postForm").addEventListener("submit", async (e) => {
       e.preventDefault();
       const type = postTypeSelect.value;
       const content = document.getElementById("postContent").value.trim();
+      if (!content) return;
 
-      if (type === "to-message") {
-        const recipient = document.getElementById("postRecipient").value.trim() || "Someone Who Needs This";
-        const newMsg = {
-          id: "user-to-" + Date.now(),
-          to: recipient,
-          message: content,
-          tag: "New Note",
-          date: "Just now"
-        };
-        savedTo.unshift(newMsg);
-        localStorage.setItem("libere_to_messages", JSON.stringify(savedTo));
-        toMessages = [...savedTo, ...initialToMessages];
-        renderToMessages();
-      } else {
-        const title = document.getElementById("postHeadline").value.trim() || "Untitled Reflection";
-        const newEntry = {
-          id: "user-feed-" + Date.now(),
-          category: type,
-          title,
-          meta: "Shared Just Now",
-          content,
-          gradient: type === "Freedom Gallery"
+      const submitBtn = e.target.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Publishing...";
+
+      try {
+        if (type === "to-message") {
+          const recipient = document.getElementById("postRecipient").value.trim() || "Someone Who Needs This";
+          await withTimeout(addDoc(collection(db, "to_messages"), {
+            to: recipient,
+            message: content,
+            tag: "Soul Note",
+            createdAt: serverTimestamp()
+          }));
+        } else {
+          const title = document.getElementById("postHeadline").value.trim() || "Untitled Reflection";
+          const gradientVal = type === "Freedom Gallery"
             ? "linear-gradient(135deg, #d49653 0%, #c26d4a 55%, #768868 100%)"
-            : ""
-        };
-        savedFeed.unshift(newEntry);
-        localStorage.setItem("libere_feed_entries", JSON.stringify(savedFeed));
-        feedEntries = [...savedFeed, ...initialFeedEntries];
-        renderFeed();
+            : "";
+          await withTimeout(addDoc(collection(db, "feed_entries"), {
+            category: type,
+            title,
+            meta: "Shared by a Soul",
+            content,
+            gradient: gradientVal,
+            createdAt: serverTimestamp()
+          }));
+        }
+      } catch (err) {
+        showDbError("publish your post", err);
+        return;
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Publish to Liberé";
       }
 
       e.target.reset();
       shareModal.classList.remove("open");
     });
 
-    // Feedback Section Interactions
     document.querySelectorAll(".mood-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".mood-btn").forEach(b => b.classList.remove("selected"));
@@ -1747,8 +1848,27 @@
       });
     });
 
-    document.getElementById("feedbackForm").addEventListener("submit", (e) => {
+    document.getElementById("feedbackForm").addEventListener("submit", async (e) => {
       e.preventDefault();
+      const nameVal = document.getElementById("feedbackName").value.trim() || "Anonymous";
+      const msgVal = document.getElementById("feedbackMessage").value.trim();
+      const selectedMoodEl = document.querySelector(".mood-btn.selected");
+      const moodVal = selectedMoodEl ? selectedMoodEl.dataset.mood : "None";
+
+      if (!msgVal) return;
+
+      try {
+        await withTimeout(addDoc(collection(db, "feedback"), {
+          name: nameVal,
+          mood: moodVal,
+          message: msgVal,
+          createdAt: serverTimestamp()
+        }));
+      } catch (err) {
+        showDbError("send your feedback", err);
+        return;
+      }
+
       e.target.reset();
       document.querySelectorAll(".mood-btn").forEach(b => b.classList.remove("selected"));
       const successBox = document.getElementById("feedbackSuccess");
@@ -1758,7 +1878,6 @@
       }, 4500);
     });
 
-    // Escape key closes any open modal
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
         shareModal.classList.remove("open");
@@ -1766,9 +1885,10 @@
       }
     });
 
-    // Initial Render
     renderToMessages();
     renderFeed();
   </script>
 </body>
 </html>
+
+
